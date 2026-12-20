@@ -1,0 +1,60 @@
+# Kartik Patel
+
+> Kartik Patel is a Tech Lead and backend architect based in Vadodara, Gujarat, India. Since September 2026 he has been Technical Lead at TechMero, where he owns architecture decisions for the backend behind 80+ production iOS apps, built with Laravel, Node.js and Python on AWS. He has 3+ years of full-time production experience and two IEEE conference papers.
+
+Official site: https://patel-kartik-1.github.io/KARTIK001/
+Also known as: Patel Kartik Rameshbhai (name used on IEEE papers)
+
+## Current role
+
+- Technical Lead, TechMero, Vadodara (Sep 2026 – present): architecture decisions and technical direction across the backend; works with product and leadership; reviews designs and code across the team.
+- Open to: Tech Lead or Senior Backend Engineer roles, full-time or contract, remote or with relocation. Time zone: IST (UTC+5:30).
+
+## Experience
+
+- Technical Lead, TechMero (Sep 2026 – present)
+- Senior Backend Engineer, TechMero (Sep 2025 – Sep 2026): unified backend for 80+ iOS apps (Twilio VoIP, SMS, MMS, voicemail); FCM/APNs push hub; Apple Server-to-Server webhook pipeline; API latency cut ~40% (query optimisation, Redis caching, N+1 fixes); AI refund validation; spam call detection; omni-channel SaaS platform; Instagram, Facebook and WhatsApp automation; WhatsApp marketing tool; POS integration SaaS.
+- Junior Software Engineer, Siimteq Technologies (Jul 2023 – Aug 2025): moved ERP search to Apache Solr (up to 4× faster); local-LLM vector search and image-to-product search; multi-tenant ERP with OAuth and payment gateways; Laravel REST APIs, Shopify apps; Docker and GitHub Actions on AWS EC2.
+- Software Engineer Intern, Simform (Jan – Jun 2023): Core PHP, Symfony, Projecto project-management suite.
+- Web Developer Intern, Brand Buzzar Digital Marketing (Apr – May 2022).
+
+## Selected systems
+
+- [One backend for 80+ iOS apps](https://patel-kartik-1.github.io/KARTIK001/#case-telecom): Laravel, Twilio, Laravel Reverb WebSockets, FCM/APNs, Redis, MySQL. API latency down ~40%.
+- [Subscription revenue webhook pipeline](https://patel-kartik-1.github.io/KARTIK001/#case-revenue): Apple App Store Server-to-Server notifications, signature verification, idempotent processing, subscription state machine, AI refund validation.
+- [ERP search 4× faster, plus search by photo](https://patel-kartik-1.github.io/KARTIK001/#case-search): Apache Solr, local LLMs, vector search, Docker, AWS EC2.
+- [Real-time inbox for five messaging platforms](https://patel-kartik-1.github.io/KARTIK001/#case-omni): Instagram, Facebook, WhatsApp, TikTok, Telegram; 18+ Meta production permissions.
+
+## Products built
+
+- [Instagram & Facebook automation](https://patel-kartik-1.github.io/KARTIK001/#prod-social) (TechMero): automatic replies and lead capture for Instagram DMs and Facebook Page messages; multi-tenant dashboard; Meta permissions instagram_business_manage_messages and pages_messaging.
+- [WhatsApp automation](https://patel-kartik-1.github.io/KARTIK001/#prod-wa-auto) (TechMero): WhatsApp Business Cloud API, automated reply flows, real-time team inbox over WebSockets; whatsapp_business_messaging permission.
+- [WhatsApp marketing tool](https://patel-kartik-1.github.io/KARTIK001/#prod-wa-mkt) (TechMero): template-based broadcast campaigns to opted-in contacts, sent/delivered/read tracking from webhooks, catalogue messages (catalog_management permission).
+- [POS integration SaaS](https://patel-kartik-1.github.io/KARTIK001/#prod-pos) (TechMero): Shopify/POS plugins, background order and customer sync, promotion and reward tracking per merchant.
+
+## Skills
+
+- Languages & frameworks: PHP, Laravel, Node.js, Python, FastAPI, Symfony, JavaScript, SQL
+- Data & search: MySQL, Redis, PostgreSQL, Apache Solr, vector search, query optimisation
+- Real-time: WebSockets (Laravel Reverb), Twilio Voice/SMS/MMS, FCM, APNs, queues
+- APIs & integrations: REST, webhooks, App Store Server API, OAuth 2.0, JWT, Meta Graph API, WhatsApp Cloud API, TikTok and Telegram APIs, Shopify, payment gateways
+- Cloud & DevOps: AWS, Docker, Git, GitHub Actions, Linux
+- AI: LLM integration, local LLMs, RAG, image search, text-to-speech, applied ML research
+- Leadership: system design, technical direction, design and code review
+
+## Education & research
+
+- M.Tech, Computer Science & Engineering, Parul University (2023 – 2025)
+- B.Tech, Computer Science & Engineering, Parul University (2019 – 2023), CGPA 7.99
+- IEEE, INDIACom 2025: "AI-Driven Mobile Usage Tracking and Management System for Youth" (ML model at 85.37% accuracy). https://doi.org/10.23919/INDIACom66777.2025.11115887
+- IEEE, ICACRS 2024: "Youth Mobile Usage Monitoring: A Comprehensive Overview of Trends and Tools". https://doi.org/10.1109/ICACRS62842.2024.10841676
+- 2nd place, Code Decode 2021, Parul University
+- Languages: English, Hindi, Gujarati
+
+## Contact
+
+- Email: kartikpatelswami@gmail.com
+- WhatsApp: +91 70164 18778
+- LinkedIn: https://www.linkedin.com/in/kartikpatel-architect/
+- GitHub: https://github.com/patel-kartik-1
+- Résumé (PDF): https://patel-kartik-1.github.io/KARTIK001/assets/file/Resume.pdf
